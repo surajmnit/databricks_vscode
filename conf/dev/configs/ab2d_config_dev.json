@@ -1,0 +1,8 @@
+{
+  "inbound_path": "abfss://your-container@storage.dfs.core.windows.net/ab2d/dev/inbound",
+  "processed_path": "abfss://your-container@storage.dfs.core.windows.net/ab2d/dev/processed",
+  "bronze_table_name": "dev_catalog.ab2d_schema.bronze_claims_dev",
+  "bronze_audit_table": "dev_catalog.ab2d_schema.bronze_audit_dev",
+  "use_small_sample": true,
+  "max_files_per_run": 1
+}
