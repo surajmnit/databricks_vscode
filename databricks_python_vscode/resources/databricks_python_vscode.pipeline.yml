@@ -1,0 +1,13 @@
+# The main pipeline for databricks_python_vscode
+resources:
+  pipelines:
+    databricks_python_vscode_pipeline:
+      name: databricks_python_vscode_pipeline
+      catalog: databricks_end_to_end
+      schema: databricks_python_vscode_${bundle.target}
+      libraries:
+        - notebook:
+            path: ../src/pipeline.ipynb
+
+      configuration:
+        bundle.sourcePath: ${workspace.file_path}/src
